@@ -4,28 +4,30 @@ const ProfilePage = () => {
   const [user, setUser] = useState({ name: "", email: "" });
   const [newEmail, setNewEmail] = useState("");
   const [message, setMessage] = useState("");
-  const [messageType, setMessageType] = useState(""); // success / error
+  const [messageType, setMessageType] = useState(""); // 'success' or 'error'
 
-  // 🔹 Load user info from backend
+  // 🔹 Fetch user on load
   useEffect(() => {
-    fetch("/api/user/1") // ✅ Relative URL
-      .then((res) => {
+    const fetchUser = async () => {
+      try {
+        const res = await fetch("/api/user/1"); // ✅ Correct URL
         if (!res.ok) throw new Error("Failed to fetch user");
-        return res.json();
-      })
-      .then((data) => {
+
+        const data = await res.json();
         setUser(data);
         setNewEmail(data.email);
-      })
-      .catch((err) => {
+      } catch (err) {
         console.error(err);
         setMessage("❌ Failed to load user");
         setMessageType("error");
         setTimeout(() => setMessage(""), 3000);
-      });
+      }
+    };
+
+    fetchUser();
   }, []);
 
-  // 🔹 Update email API call
+  // 🔹 Update email
   const updateEmail = async () => {
     try {
       const res = await fetch("/api/user/1", {
@@ -50,7 +52,6 @@ const ProfilePage = () => {
       setMessageType("error");
     }
 
-    // Message auto-hide after 3 seconds
     setTimeout(() => setMessage(""), 3000);
   };
 
@@ -88,7 +89,6 @@ const ProfilePage = () => {
   );
 };
 
-// 💅 Inline CSS styles
 const styles = {
   container: {
     textAlign: "center",

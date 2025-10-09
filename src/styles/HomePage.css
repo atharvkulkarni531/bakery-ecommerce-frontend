@@ -34,6 +34,7 @@
   background: orange   ;
   overflow: hidden;
   font-family: 'Poppins', sans-serif;
+  background: url("https://th.bing.com/th/id/R.c198e278061a01c4f3586f5d3ed6a4c4?rik=y%2b87YvaU3ogZ%2fg&riu=http%3a%2f%2fimages.unsplash.com%2fphoto-1523294587484-bae6cc870010%3fixlib%3drb-1.2.1%26q%3d80%26fm%3djpg%26crop%3dentropy%26cs%3dtinysrgb%26w%3d1080%26fit%3dmax%26ixid%3deyJhcHBfaWQiOjEyMDd9&ehk=Lw%2fGxzoK9RABzTM2%2fNZ1Z%2blu5pakfLyhpWVQL5b2kmc%3d&risl=&pid=ImgRaw&r=0") no-repeat center/cover;
 }
 .liquid-blob {
   position: absolute;

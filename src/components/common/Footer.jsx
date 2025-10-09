@@ -14,7 +14,7 @@ const Footer = () => {
     <footer className="bg-light text-center text-lg-start mt-auto">
       <div className="container p-4">
         <div className="text-center p-3">
-          &copy; {new Date().getFullYear()} E-commerce App
+          &copy; {new Date().getFullYear()} Bakery shop
         </div>
       </div>
     </footer>

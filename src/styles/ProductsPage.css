@@ -166,6 +166,7 @@ body {
 .product-card:hover .product-card-img-container img {
   transform: scale(1.05);
 }
+
 /* --- Entrance Animations --- */
 .animate__fadeInUp {
   animation: fadeInUp 1s ease-out forwards;
