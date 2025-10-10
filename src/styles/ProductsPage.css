@@ -121,7 +121,7 @@ body {
   }
 }
 /* Add to the top of your ProductPage.css file */
-.hero-section {
+.hero-sections {
   background: linear-gradient(135deg, #dcaa06 0%, #cb8a08 100%);
   padding: 8rem 0;
   border-bottom: 2px solid #555;

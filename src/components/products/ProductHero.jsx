@@ -38,7 +38,7 @@ const ProductHero = ({ searchTerm, setSearchTerm }) => {
     // - text-white: Sets text color to white.
     // - py-5: Adds padding vertically (top and bottom) using Bootstrap's spacing utility.
     // - mb-4: Adds margin at the bottom using Bootstrap.
-    <header className="hero-section text-center text-white py-5 mb-4">
+    <header className="hero-sections text-center text-white py-5 mb-4">
       {/* Bootstrap container for standard centered content width. */}
       <div className="container">
         {/* Main Title */}
