@@ -31,10 +31,10 @@
   /* background: #53697A    ; */
     width: 100%;
   max-width: 500vw; /* ensures it never shrinks */
-  background: orange   ;
+  background: orange;  
+  background:url('/public/back.jpg') no-repeat center/cover;
   overflow: hidden;
   font-family: 'Poppins', sans-serif;
-  background: url("/ecommerce-project/frontend/public/back.jpeg") no-repeat center/cover;
 }
 .liquid-blob {
   position: absolute;
